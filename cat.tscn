@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://cc312mw64vi7e"]
+
+[ext_resource type="PackedScene" uid="uid://ctb4g3j048cp2" path="res://Assets/Textures/Characters/maxwell_the_cat/scene.gltf" id="1_oc0ii"]
+
+[node name="Sketchfab_Scene" instance=ExtResource("1_oc0ii")]
